@@ -1,5 +1,5 @@
 ## Developing a new feature
-This tutorial will help you through the development of a new feature of an iOS project here at Outsmart. I'll propose some good practices and give tips on how to use our available tools. I'll try to explain some architecture decisions we made, and I'm open for suggestions and questions about it. There is a Base Project with some examples that will be referred during this tutorial. If you want to follow them, you can clone the base project from our remote repository into your local machine.
+This tutorial will help you through the development of a new feature of an iOS project here at Outsmart. I'll propose some good practices and give tips on how to use our available tools. I'll try to explain some architecture decisions we made, and I'm open for suggestions and questions about it. There is a Base Project with some examples that will be referred during this tutorial. If you want to follow them, you can clone the base project from our remote repository into your local machine. https://bitbucket.org/appsimples/base-project-ios/src/master/
 
 _tip: If you need help setting up a iOS development environment please check this tutorial on our wiki_
 ## User Stories
