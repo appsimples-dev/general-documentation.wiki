@@ -118,7 +118,7 @@ class func goToUserProfile (userId: String, parent: Any) {
 }
 ```
 
-First we create a new instance of our view controller, then we use the start function to include the new instance on the navigation hierarchy. This is a comodity function that we created, simplifying the process of navigating to a new vc. The parent param will normally be a UINavigationController or a UIViewController.
+First we create a new instance of our view controller, then we use the start function to include the new instance on the navigation hierarchy. This is a convenience function that we created, simplifying the process of navigating to a new vc. The parent param will normally be a UINavigationController or a UIViewController.
 
 Now you can choose any view controller in our app and use the coordinator to navigate to our profile screen. As an example open the StandardViewController.swift file, and modify the flash function as follows.
 
